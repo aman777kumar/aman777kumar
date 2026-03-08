@@ -1,4 +1,4 @@
-# 💀 reaperaman
+# Aman Kumar
 
 **Penetration Tester • SOC Analyst • Threat Hunter • Network Security Engineer**  
 Specialized in Offensive Security, SIEM Operations, and Network Defense.
@@ -7,7 +7,7 @@ Specialized in Offensive Security, SIEM Operations, and Network Defense.
 
 ### 👾 About Me
 
-Hi, I'm **reaperaman** — a cybersecurity engineer operating on both sides of the wire.
+Hi, I'm **Aman kumar** — a cybersecurity engineer operating on both sides of the wire.
 
 > 💡 **Tip**  
 > Want to know where your attack surface stands? I help organizations identify vulnerabilities, tune detection rules, and build resilient network defenses — before the real attackers get there.
